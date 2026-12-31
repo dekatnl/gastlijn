@@ -1,7 +1,0 @@
-DE GASTLIJN
-Open public/index.html in een browser of zet de inhoud van public op een HTTPS-site. Alleen de serverversie ondersteunt meldingen. Gebruik steeds dezelfde browser en hetzelfde adres. Een beginscherm-app kan eigen opslag hebben. Begin daar je spel.
-
-Pushserver voor privégebruik
-Gebruik Node.js 24 met blijvende opslag. Voer in de uitgepakte map npm ci uit. Start met CONTACT=mailto:jouw@email.nl node server.cjs (vul je eigen mailadres in). Zet een HTTPS-reverseproxy voor 127.0.0.1:8080 op de root van een eigen domein. Laat het proces draaien. Beperk toegang en verzoekfrequentie bij de proxy. Publiceer nooit de projectmap zelf. Houd vapid.json en jobs.sqlite privé en bewaar ze bij updates.
-Open de HTTPS-link in Safari. Deel > Zet op beginscherm. Open via het icoon, tik op ••• en schakel meldingen in. Sta ze toe. De server bewaart voor lange pauzes het pushabonnement, een willekeurig spelnummer en de tijd tot verzending. Geen chatinhoud. Per pauze één algemene melding. Internet nodig bij het plannen. Er zijn geen automatische herhaalpogingen bij mislukte verzending.
-De snelle stand verkort ook een al ingeplande pauze. Terugschakelen werkt vanaf de volgende pauze. Als je meerdere berichten stuurt terwijl Noor weg is, reageert ze op het laatste.
